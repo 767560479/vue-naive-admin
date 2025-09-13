@@ -14,7 +14,7 @@
   "dependencies": {
     "@arco-design/color": "^0.4.0",
     "@vueuse/core": "^13.7.0",
-    "axios": "^1.11.0",
+    "axios": "^1.12.0",
     "dayjs": "^1.11.13",
     "echarts": "^6.0.0",
     "lodash-es": "^4.17.21",
